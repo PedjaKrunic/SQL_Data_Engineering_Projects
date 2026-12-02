@@ -1,5 +1,5 @@
 # Data Warehouse & Mart Build: Production ELT Pipeline
-An end-to-end batch data engineering project that loads job posting CSV files from Google Cloud Storage into a DuckDB Data Warehouse, then transforms the data into three analytical Data Marts. The project demonstrates dimensional modeling, SQL transformations, data aggregation, and incremental data synchronization.
+An end-to-end batch data engineering project that loads job posting CSV files from **Google Cloud Storage** into a **DuckDB** Data Warehouse, then transforms the data into three analytical Data Marts. The project demonstrates dimensional modeling, SQL transformations, data aggregation, and incremental data synchronization.
 
 ## Project Overview 
 **Objective:** Build a Data Warehouse that organizes job posting data and provides a structured foundation for different analytical use cases.
@@ -134,8 +134,7 @@ A Data Mart designed to track selected job roles and their priority levels.
 - **MERGE Operations:** Incremental updates using `MERGE INTO` with `WHEN MATCHED`, `WHEN NOT MATCHED` and `WHEN NOT MATCHED BY SOURCE` to synchronize records.
 - **CTEs:** Use Common Table Expressions to organize complex queries and intermediate transformations.
 - **Joins:** Combine data from fact, dimension, and bridge tables.
-- **Aggregations:** Use `COUNT`, SUM`, and `ARRAY_AGG` to summarize and reshape data.
-- **Nested Data Structures:** Use `STRUCT_PACK` to organize skill information into structured arrays.
+- **Aggregations:** Use `COUNT` and `SUM` to summarize and reshape data.
 - **Date Functions:** Use `DATE_TRUNC('month')`, `EXTRACT(quarter)` to create monthly and quarterly date attributes.
 - **Conditional Logic:** `CASE WHEN` conversions for aggregating flags (remote, health insurance, no degree)
 - **Schema Organization:** Separate schemas (`flat_mart`, `skills_mart`, `priority_mart`) for logical separation
